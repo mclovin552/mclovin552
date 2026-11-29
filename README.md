@@ -1,2 +1,1 @@
-![C++](https://shields.io)
-![C#](https://shields.io)
+[![My Skills](https://skillicons.dev)](https://skillicons.dev)
