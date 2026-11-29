@@ -7,7 +7,7 @@ Hey, soy un desarrollador 👋
 🛠️ Lenguajes y herramientas que utilizo
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=cpp,cs,vscode,vs,arch,linux,qt" />
+<img src="https://skillicons.dev/icons?i=cpp,cs,vscode,visualstudio,arch,linux,qt" />
 </p>
 
 <div align="center">
