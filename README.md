@@ -9,5 +9,6 @@
 </p>
 
 <div align="center">
-  <img src="https://images.hdqwalls.com/download/rami-malek-in-mr-robot-season-2-pic-3840x2160.jpg" width="450">
+  <img src="https://cdn.frasix.it/image/frasix/6b807c5e-8c07-47c2-a4ef-ed2d21171969/mr-robot-elliot-alderson-1920x1080.jpg"
+       width="400">
 </div>
